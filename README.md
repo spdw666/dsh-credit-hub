@@ -2,7 +2,7 @@
 
 [![Plugin CI](https://github.com/spdw666/dsh-credit-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/spdw666/dsh-credit-hub/actions/workflows/ci.yml)
 
-**DSH 原生多平台账号、模型路由、错峰签到、事件通知与额度预测插件。** 当前正式发布版 **0.3.6**。
+**DSH 原生多平台账号、模型路由、错峰签到、事件通知与额度预测插件。** 当前正式发布版 **0.3.7**。
 
 Native DSH account and model routing management with staggered check-ins, event notifications, and measured quota forecasts.
 
@@ -106,13 +106,23 @@ DSH 隐藏/失焦时保留通知，聚焦显示后确认；这是应用内通知
 ![额度预测](docs/screenshots/forecast-sample.png)
 
 ## 排查：插件显示「未运行」
-
 DSH 插件页对 `dsh-credit-hub` 显示「未运行」时，实际只有两类原因，互不重叠，按顺序查两分钟能定位：
 
 1. **宿主版本不在审计范围**。本插件只声明经过实测的宿主版本（当前 45 个官方 tag，0.1.0-rc.7 到 0.3.0-rc.1）。DSH 升级后页面会把插件声明的完整版本列表打印出来并提示不兼容 —— 这说明是版本问题，把插件升到适配新宿主的那一版即可，每个 Release 说明都写明它适配的 DSH 版本。
 2. **profile 的 `cordis.patch.yml` 里有重复的禁用条目**。同一个 `id: dsh-credit-hub` 如果出现两次，后一条 `disabled: true` 会覆盖前面 `DSH_CREDIT_HUB_BEGIN/END` 之间的 `disabled: false`。查法：`grep -n -A2 "id: dsh-credit-hub" <profile>/cordis.patch.yml`，只应保留 BEGIN/END 之间那一条。
 
 区分的判据是日志而不是猜：看 `runtime/logs/credit-hub-worker.log` 最后一条 `READY`／`STOPPED` 的时间。若它停在很久以前、而 DSH 最近刚启动过，说明插件根本没被加载（原因 2）；若日志里有紧跟启动时间的失败原因，按那条错误处理。
+
+## 本地 HTTP 边界
+
+插件的 worker 在 `127.0.0.1` 上起一个随机端口，只给宿主与本机管理面用。这个边界是**有意设计并逐条测过**的，不是默认值：
+
+- **跨源浏览器页面拿不到任何东西**。任何 `Origin` 与自身不符的请求在路由之前就返回 403 `origin_rejected` —— 包括**带着泄露的 key** 的请求，因为 Origin 检查在校验凭据之前。这条挡住了「浏览器里打开的网页偷偷调本地端口」这一整类攻击。
+- **伪造 `Host` 头同样被拒**（403 `host_rejected`），避免 DNS 重绑定把请求指到本机。
+- **未鉴权的暴露面只有两处**：`/health`（只返回存活与版本）与静态外壳 `/`、`/app.js`、`/styles.css`（一个登录表单，不含任何账号数据）。外壳带 `frame-ancestors 'none'`（不可被别的源用 iframe 嵌入）与 `connect-src 'self'`。
+- 其余全部需要 Bearer：管理面用每次启动随机生成的 adminKey，推理面用单独的 apiKey；两者互不通用。
+
+对应的断言在 `engine/tests/browser-boundary.test.mjs`，用真实 HTTP 服务器跑，不是 mock。任何让上面某条失效的改动都会让测试变红。
 
 ## 兼容证据
 

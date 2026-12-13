@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.3.7
+
+Answer the security disclosure the market maintainer appended to our entry on
+2026-11-25 ("Its HTTP routes have no DSH access check, so a web page open in your
+browser could call them.") by reproducing it instead of accepting or arguing
+with it.
+
+- Measured against a real HTTP server: a foreign `Origin` is refused with 403
+  `origin_rejected` **before** the credential is examined, so a page with a
+  leaked key still gets nothing; a forged `Host` is refused with `host_rejected`;
+  an unauthenticated same-origin call is refused with 401. The only
+  unauthenticated surfaces are `/health` and the static login shell, which carry
+  no account data and are served with `frame-ancestors 'none'` and
+  `connect-src 'self'`.
+- So the disclosure does not hold for any release this repository shipped from
+  v0.2.10 through v0.3.6 — every one of those tags already carries the origin
+  check. (What earlier drafts or other forks did is outside what this repository
+  can show.) The entry text stays as the maintainer wrote it; this release ships
+  the boundary as a test (`engine/tests/browser-boundary.test.mjs`) and as a
+  README section, so anyone can re-run the check instead of taking either side
+  on trust.
+- No runtime behaviour changed: the test pins what the server already did.
+
 ## 0.3.6
 
 Follow the host to DSH 0.3.0-rc.1, the first stable-cordis release of the 0.3.0
