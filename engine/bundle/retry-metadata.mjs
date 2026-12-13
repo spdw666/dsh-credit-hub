@@ -47,6 +47,11 @@ export function enrichGatewayFailure(failure,{ownedRelay=false,partial=false,abo
   // No untrusted upstream prose/body survives into durable client history.
   const message=[`${meta.status??failure.status??'HTTP'}: 网关请求失败（${meta.gatewayCode}）`,meta.upstreamCode!==undefined?`上游代码 ${meta.upstreamCode}`:null,meta.rateLimitKind?`限流类别 ${meta.rateLimitKind}`:null,meta.relayFailure?.root?`主因 ${meta.relayFailure.root.platform??'upstream'}/${meta.relayFailure.root.code??'upstream_error'} HTTP ${meta.relayFailure.root.status??'unknown'}`:null,meta.relayFailure?`已发出 ${meta.relayFailure.attemptCount??0} 次；跳过 ${meta.relayFailure.skippedCount??0} 个不适用候选`:null,meta.gatewayRequestId?`请求 ${meta.gatewayRequestId}`:null,official?`官方等待 ${meta.retryAfterSeconds} 秒`:null].filter(Boolean).join('；');
   const enriched={...failure,...meta,message};
+  // Only validated official metadata may become providerRetryAfterMs. A host that
+  // parses `retry-after` itself (pi-ai 1.9 does) can leave a number on the failure
+  // before we see it, so the field is rebuilt from our own whitelist instead of
+  // inherited: otherwise a raw header would outrank the classification below.
+  delete enriched.providerRetryAfterMs;
   // Zero is valid protocol metadata, but DSH's LlmFailure only admits positive ms.
   if(official&&meta.retryAfterSeconds>0)enriched.providerRetryAfterMs=meta.retryAfterSeconds*1000;
   // A local cooldown is not an official provider Retry-After instruction.

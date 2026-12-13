@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.3.6
+
+Follow the host to DSH 0.3.0-rc.1, the first stable-cordis release of the 0.3.0
+line. Five hosts land in this window (0.2.3-alpha.3/alpha.4, 0.3.0-alpha.1,
+0.3.0-rc.1), all audited.
+
+- **No plugin runtime change.** Across all five, llm stays at 66 exports and
+  typert at 16, the 18 audited seams keep their shape, and the three client
+  slots this plugin occupies (keyed `main`, list `sidebar.panellist`, list
+  `settings.section`) keep their contracts. The five symbols the plugin binds —
+  `resolveRetryPolicy`, `attributionHeaders`, `PiAiAdapter`,
+  `TypertRemoteService`, `Remote` — are present and behave as expected on the
+  installed 0.3.0-rc.1 host.
+- The vendored mix left prerelease: cordis `4.2.0-alpha.1 → 4.2.0`, schemastery
+  `3.20.0-alpha.1 → 3.20.0`, and pi-ai moved `^1.3.0 → ^1.9.0`. The peer range
+  now admits `^1.9.0` and `^1.8.0` alongside the older lines.
+- Audited tag matrix 41 → 45 (last tag `dsh-v0.3.0-rc.1`, sha `bb6cdc38…`); the
+  development SDK defaults to 0.3.0-rc.1 with one locked vendor row per host
+  line; CI grows to 13 jobs, adding alpha.3, alpha.4, 0.3.0-alpha.1 and rc.1.
+- Evidence note: the 0.3.0-line rows record **host-line package evidence**, not a
+  rebuild of each tag's own sources. Those sources are pinned separately, per
+  path, by `sourceEvidence` sha256 in the same matrix row.
+
 ## 0.3.5
 
 Documentation only. Add a troubleshooting section for the "plugin shows 未运行"

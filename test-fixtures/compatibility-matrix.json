@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-11-25T08:21:00.097Z",
-  "scope": "All 41 official release tags present in the saved 2026-11-12 GitHub tag inventory; source and module contract checks, not 41 installed desktop runtimes.",
+  "collectedAt": "2026-12-13T07:29:23.327Z",
+  "scope": "All 45 official release tags present in the saved 2026-11-12 GitHub tag inventory; source and module contract checks, not 45 installed desktop runtimes.",
   "firstTag": "dsh-v0.1.0-rc.7",
-  "lastTag": "dsh-v0.2.3-alpha.2",
-  "exactDshRange": "0.2.3-alpha.2 || 0.2.2-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.3 || 0.2.2-rc.2 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.4 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.1-alpha.5 || 0.2.1-alpha.4 || 0.2.1-alpha.3 || 0.2.1-alpha.2 || 0.2.1-alpha.1 || 0.2.0-rc.2 || 0.2.0-rc.1 || 0.1.7-rc.2 || 0.1.7-rc.1 || 0.1.7-alpha.2 || 0.1.7-alpha.1 || 0.1.6-alpha.2 || 0.1.6-alpha.1 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.3-alpha.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2 || 0.1.2-alpha.1 || 0.1.1-rc.2 || 0.1.1-rc.1 || 0.1.0-rc.8 || 0.1.0-rc.7",
+  "lastTag": "dsh-v0.3.0-rc.1",
+  "exactDshRange": "0.3.0-rc.1 || 0.3.0-alpha.1 || 0.2.3-alpha.4 || 0.2.3-alpha.3 || 0.2.3-alpha.2 || 0.2.2-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.3 || 0.2.2-rc.2 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.4 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.1-alpha.5 || 0.2.1-alpha.4 || 0.2.1-alpha.3 || 0.2.1-alpha.2 || 0.2.1-alpha.1 || 0.2.0-rc.2 || 0.2.0-rc.1 || 0.1.7-rc.2 || 0.1.7-rc.1 || 0.1.7-alpha.2 || 0.1.7-alpha.1 || 0.1.6-alpha.2 || 0.1.6-alpha.1 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.3-alpha.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2 || 0.1.2-alpha.1 || 0.1.1-rc.2 || 0.1.1-rc.1 || 0.1.0-rc.8 || 0.1.0-rc.7",
   "workerNodeMinimum": "22.23.3",
   "manifestRecommendations": {
     "hostNode": "^24.22.3 || >=26.13.1",
-    "dshSdk": "0.2.3-alpha.2 || 0.2.2-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.3 || 0.2.2-rc.2 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.4 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.1-alpha.5 || 0.2.1-alpha.4 || 0.2.1-alpha.3 || 0.2.1-alpha.2 || 0.2.1-alpha.1 || 0.2.0-rc.2 || 0.2.0-rc.1 || 0.1.7-rc.2 || 0.1.7-rc.1 || 0.1.7-alpha.2 || 0.1.7-alpha.1 || 0.1.6-alpha.2 || 0.1.6-alpha.1 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.3-alpha.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2 || 0.1.2-alpha.1 || 0.1.1-rc.2 || 0.1.1-rc.1 || 0.1.0-rc.8 || 0.1.0-rc.7",
-    "cordis": "4.2.0-alpha.1 || 4.1.0 || 4.0.5 || 4.0.5-alpha.2 || 4.0.5-alpha.1 || 4.0.4 || 4.0.3 || 4.0.2 || 4.0.1",
-    "schemastery": "3.20.0-alpha.1 || 3.19.0 || 3.18.5 || 3.18.5-alpha.2 || 3.18.5-alpha.1 || 3.18.4 || 3.18.3 || 3.18.2 || 3.18.1",
-    "piAi": "^1.3.0 || ^1.1.0 || ^1.0.2 || ^0.87.1 || ^0.85.1 || ^0.84.2 || ^0.82.1",
+    "dshSdk": "0.3.0-rc.1 || 0.3.0-alpha.1 || 0.2.3-alpha.4 || 0.2.3-alpha.3 || 0.2.3-alpha.2 || 0.2.2-rc.5 || 0.2.2-rc.4 || 0.2.2-rc.3 || 0.2.2-rc.2 || 0.2.2-rc.1 || 0.2.1-rc.5 || 0.2.1-rc.4 || 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.1-alpha.5 || 0.2.1-alpha.4 || 0.2.1-alpha.3 || 0.2.1-alpha.2 || 0.2.1-alpha.1 || 0.2.0-rc.2 || 0.2.0-rc.1 || 0.1.7-rc.2 || 0.1.7-rc.1 || 0.1.7-alpha.2 || 0.1.7-alpha.1 || 0.1.6-alpha.2 || 0.1.6-alpha.1 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.5-alpha.2 || 0.1.5-alpha.1 || 0.1.3-alpha.2 || 0.1.3-alpha.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.4 || 0.1.2-alpha.3 || 0.1.2-alpha.2 || 0.1.2-alpha.1 || 0.1.1-rc.2 || 0.1.1-rc.1 || 0.1.0-rc.8 || 0.1.0-rc.7",
+    "cordis": "4.2.0 || 4.2.0-alpha.4 || 4.2.0-alpha.3 || 4.2.0-alpha.2 || 4.2.0-alpha.1 || 4.1.0 || 4.0.5 || 4.0.5-alpha.2 || 4.0.5-alpha.1 || 4.0.4 || 4.0.3 || 4.0.2 || 4.0.1",
+    "schemastery": "3.20.0 || 3.20.0-alpha.4 || 3.20.0-alpha.3 || 3.20.0-alpha.2 || 3.20.0-alpha.1 || 3.19.0 || 3.18.5 || 3.18.5-alpha.2 || 3.18.5-alpha.1 || 3.18.4 || 3.18.3 || 3.18.2 || 3.18.1",
+    "piAi": "^1.9.0 || ^1.8.0 || ^1.3.0 || ^1.1.0 || ^1.0.2 || ^0.87.1 || ^0.85.1 || ^0.84.2 || ^0.82.1",
     "clientInject": [
       "@deepseek-ai/dsh-client-connection",
       "@deepseek-ai/dsh-client-ui-layout",
@@ -20,6 +20,774 @@
     ]
   },
   "releases": [
+    {
+      "tag": "dsh-v0.3.0-rc.1",
+      "version": "0.3.0-rc.1",
+      "sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87",
+      "sourceEvidence": {
+        "llm": {
+          "path": "packages/llm/llm/src/index.ts",
+          "sha256": "d0392ffa974b6c75fa68c6a37353046665912c6b92291c2dee4e768193d17d71",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/llm/llm/src/index.ts"
+        },
+        "adapter": {
+          "path": "packages/llm/llm-pi-ai/src/adapter.ts",
+          "sha256": "8ab72c12ffb433d623c5db57707740ebba2ae4b42869763cdad464e661313273",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/llm/llm-pi-ai/src/adapter.ts"
+        },
+        "typert": {
+          "path": "packages/typert/protocol/src/index.ts",
+          "sha256": "bfedc58927579edea8811313ae6c0174370ad354d8aef8c8591008cc292b3ffa",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/typert/protocol/src/index.ts"
+        },
+        "llmPackage": {
+          "path": "packages/llm/llm/package.json",
+          "sha256": "82dd56de5fdc8e855031da8b59cd25248afe9daa20d7a688ec490ecfc756ad02",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/llm/llm/package.json"
+        },
+        "adapterPackage": {
+          "path": "packages/llm/llm-pi-ai/package.json",
+          "sha256": "bcbcc66ad408a15067c00ec329aaa815d2e58ee1ee18f84de82843330d5c002b",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/llm/llm-pi-ai/package.json"
+        },
+        "typertPackage": {
+          "path": "packages/typert/protocol/package.json",
+          "sha256": "07fa506264ab70a5b5a3bc11410199746963d522d8892d699497c32efda4017e",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/typert/protocol/package.json"
+        },
+        "cordis": {
+          "path": "vendor/cordis/package.json",
+          "sha256": "467f0f3d92391c237fe55163ed61dbf86feb06b96709afa7151618c662080d78",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/vendor/cordis/package.json"
+        },
+        "schemastery": {
+          "path": "vendor/schemastery/package.json",
+          "sha256": "0122a264c20e6115ab151eca3247fa505da1cd93c45c3d87cd359194e88cb55b",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/vendor/schemastery/package.json"
+        },
+        "rootPackage": {
+          "path": "package.json",
+          "sha256": "e436b6128ab30f8b20f556c6ab6ff8901c052a47f7bce9d34157caf16625306c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/package.json"
+        },
+        "connection": {
+          "path": "packages/client/connection/src/index.ts",
+          "sha256": "ff3ae02f2f0e151822d7a1be9a0678f09c6a677df40e6dded84607aa2f74f72f",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/connection/src/index.ts"
+        },
+        "slots": {
+          "path": "packages/client/ui-slots/src/client/index.ts",
+          "sha256": "785610b8d2ade53bde41ab16533b1672b0834577c3ebf5e34c764743a83f4330",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-slots/src/client/index.ts"
+        },
+        "sidebar": {
+          "path": "packages/client/ui-sidebar/src/client/index.ts",
+          "sha256": "61cc334166a838700602daaf9ad8071af543a8a8960c73ba03087f816501de07",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-sidebar/src/client/index.ts"
+        },
+        "settings": {
+          "path": "packages/client/ui-settings/src/client/index.ts",
+          "sha256": "74802916a0c9c070558d9863d987a96cb06205da04a67c7a1449f54d1fc219e6",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-settings/src/client/index.ts"
+        },
+        "layout": {
+          "path": "packages/client/ui-layout/src/client/index.ts",
+          "sha256": "38bdd0670d6b9e0d80fbee3075e76a32aaba46919dc3c06fbc8f8a82b337aff0",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-layout/src/client/index.ts"
+        },
+        "clientRpc": {
+          "path": "packages/client/connection/src/client/rpc.ts",
+          "sha256": "4bec17b73920825c11699123970d0d52ed121737d6c88fea9f2003402bb167a7",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/connection/src/client/rpc.ts"
+        },
+        "clientWebApi": {
+          "path": "packages/client/connection/src/client/api.ts",
+          "sha256": "d0debc806f5f10cc4049427c408c46d79cd58f59db9a62ab9432690904c1fd32",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/connection/src/client/api.ts"
+        },
+        "slotsRuntime": {
+          "path": "packages/client/ui-renderer/src/client/registry.ts",
+          "sha256": "c66a5ca95339692de1afa3e3e8edd3e82025833f74db4b48567511ab89568392",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-renderer/src/client/registry.ts"
+        },
+        "settingsContract": {
+          "path": "packages/client/ui-settings/src/client/contract/slots.ts",
+          "sha256": "5db4a2ce059582b70e8bf00481e36b730ac5e61894a81f3ae40dd02b3936a1dc",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-settings/src/client/contract/slots.ts"
+        },
+        "layoutService": {
+          "path": "packages/client/ui-layout/src/client/service.ts",
+          "sha256": "0892c392bd62e412c67e3d85e01fc5c0ca8187c806dfb98c4e59afd3c7ebccca",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-layout/src/client/service.ts"
+        },
+        "gateway": {
+          "path": "packages/api/gateway/src/index.ts",
+          "sha256": "c302052f192424b572d152f0ff1136d55e7cf8fbc9b3c13226efe6c1013a0f34",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/api/gateway/src/index.ts"
+        },
+        "sidebarContract": {
+          "path": "packages/client/ui-sidebar/src/client/contract/slots.ts",
+          "sha256": "28883c913be36906e9821d264771578ccd121fd0204ec3bed28fbcc1ca13da91",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-sidebar/src/client/contract/slots.ts"
+        },
+        "connectionPackage": {
+          "path": "packages/client/connection/package.json",
+          "sha256": "366f8ad2ee77e266a38cf7a512ad02588f40a741f428e8c6302ffe144d5c29a1",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/connection/package.json"
+        },
+        "layoutPackage": {
+          "path": "packages/client/ui-layout/package.json",
+          "sha256": "b443b9de7b88892bb85463ec2ff34d82ac1eac159a4c6ae6494a45fed999edb6",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-layout/package.json"
+        },
+        "sidebarPackage": {
+          "path": "packages/client/ui-sidebar/package.json",
+          "sha256": "a147f973b91aecd77674f4c9929af4d2e769114285fa276714970035d5f2c59c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-sidebar/package.json"
+        },
+        "settingsGeneralPackage": {
+          "path": "packages/client/ui-settings-general/package.json",
+          "sha256": "48ef4f8a886dae947f01b3a0934d53e0191dca0ed153cdb7ba90bb2875b78bf4",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/ui-settings-general/package.json"
+        },
+        "clientConnection": {
+          "path": "packages/client/connection/src/client/index.ts",
+          "sha256": "035580123a3628417f08b5babb69394bff5a66798fdb912439ef783ecf66f313",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/bb6cdc38265d7e445b9ae6e18ff025cc918a9b87/packages/client/connection/src/client/index.ts"
+        }
+      },
+      "sdk": {
+        "llm": "0.3.0-rc.1",
+        "adapter": "0.3.0-rc.1",
+        "typert": "0.3.0-rc.1",
+        "piAi": "^1.9.0",
+        "cordis": "4.2.0",
+        "schemastery": "3.20.0",
+        "hostNode": "^24.22.3 || >=26.13.1",
+        "clientPackages": {
+          "connectionPackage": "@deepseek-ai/dsh-client-connection",
+          "layoutPackage": "@deepseek-ai/dsh-client-ui-layout",
+          "sidebarPackage": "@deepseek-ai/dsh-client-ui-sidebar",
+          "settingsGeneralPackage": "@deepseek-ai/dsh-client-ui-settings-general"
+        }
+      },
+      "features": {
+        "registerAdapter": true,
+        "registerConfigurableProviders": true,
+        "registerModelDiscovery": true,
+        "stream": true,
+        "streamWithSnapshot": true,
+        "prepareCall": true,
+        "typertRemote": true,
+        "typertService": true,
+        "rpcFourArguments": true,
+        "rpcResultEnvelope": true,
+        "rpcNamedArgs": true,
+        "rpcOkValue": true,
+        "slotInject": true,
+        "settingsSection": true,
+        "keyedMain": true,
+        "sidebarPanelList": true,
+        "selectPanel": true,
+        "clientConnection": true
+      },
+      "verification": {
+        "sourceAudit": true,
+        "registrationFixture": true,
+        "officialModuleFixture": true,
+        "fullHistoricalHostRuntime": false
+      },
+      "moduleFixture": {
+        "evidenceKind": "host-line packages, not a rebuild of this tag",
+        "hostPackages": "real DSH installation on the cordis 4.2.0 line",
+        "llm": "resolveRetryPolicy + attributionHeaders",
+        "typert": "TypertRemoteService + Remote initializer",
+        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "streamFixture": {
+          "outputBudget": 64000,
+          "requestUntouched": true,
+          "upstreamNetwork": false
+        },
+        "upstreamNetwork": false,
+        "fullHistoricalHostRuntime": false
+      }
+    },
+    {
+      "tag": "dsh-v0.3.0-alpha.1",
+      "version": "0.3.0-alpha.1",
+      "sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
+      "sourceEvidence": {
+        "llm": {
+          "path": "packages/llm/llm/src/index.ts",
+          "sha256": "d0392ffa974b6c75fa68c6a37353046665912c6b92291c2dee4e768193d17d71",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/llm/llm/src/index.ts"
+        },
+        "adapter": {
+          "path": "packages/llm/llm-pi-ai/src/adapter.ts",
+          "sha256": "8ab72c12ffb433d623c5db57707740ebba2ae4b42869763cdad464e661313273",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/llm/llm-pi-ai/src/adapter.ts"
+        },
+        "typert": {
+          "path": "packages/typert/protocol/src/index.ts",
+          "sha256": "bfedc58927579edea8811313ae6c0174370ad354d8aef8c8591008cc292b3ffa",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/typert/protocol/src/index.ts"
+        },
+        "llmPackage": {
+          "path": "packages/llm/llm/package.json",
+          "sha256": "b876f74e04d38ee2035c8633fa8a8699e14a3d65053cd689cd6903d907ce3f9e",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/llm/llm/package.json"
+        },
+        "adapterPackage": {
+          "path": "packages/llm/llm-pi-ai/package.json",
+          "sha256": "ed7a41769d355ca05156c291c248b6195b7f85f9d2e72f2585e0824e9857e938",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/llm/llm-pi-ai/package.json"
+        },
+        "typertPackage": {
+          "path": "packages/typert/protocol/package.json",
+          "sha256": "7c55d05c20b4e0d2d0932ba837178270e7f8773838d5a73a122eabda2d10508e",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/typert/protocol/package.json"
+        },
+        "cordis": {
+          "path": "vendor/cordis/package.json",
+          "sha256": "56f5f2adb607ef155a7e95c4fda5f0373ab24e750bddbe0b32408bbacff63309",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/vendor/cordis/package.json"
+        },
+        "schemastery": {
+          "path": "vendor/schemastery/package.json",
+          "sha256": "d136f035c03e017463fb975760b59565ab4d70c0ad342702a263fbf108125525",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/vendor/schemastery/package.json"
+        },
+        "rootPackage": {
+          "path": "package.json",
+          "sha256": "6a463781388ed27628eac54af9e26d5c4c484f9f392298e4de3906d3e4508246",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/package.json"
+        },
+        "connection": {
+          "path": "packages/client/connection/src/index.ts",
+          "sha256": "ff3ae02f2f0e151822d7a1be9a0678f09c6a677df40e6dded84607aa2f74f72f",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/connection/src/index.ts"
+        },
+        "slots": {
+          "path": "packages/client/ui-slots/src/client/index.ts",
+          "sha256": "785610b8d2ade53bde41ab16533b1672b0834577c3ebf5e34c764743a83f4330",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-slots/src/client/index.ts"
+        },
+        "sidebar": {
+          "path": "packages/client/ui-sidebar/src/client/index.ts",
+          "sha256": "61cc334166a838700602daaf9ad8071af543a8a8960c73ba03087f816501de07",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-sidebar/src/client/index.ts"
+        },
+        "settings": {
+          "path": "packages/client/ui-settings/src/client/index.ts",
+          "sha256": "74802916a0c9c070558d9863d987a96cb06205da04a67c7a1449f54d1fc219e6",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-settings/src/client/index.ts"
+        },
+        "layout": {
+          "path": "packages/client/ui-layout/src/client/index.ts",
+          "sha256": "38bdd0670d6b9e0d80fbee3075e76a32aaba46919dc3c06fbc8f8a82b337aff0",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-layout/src/client/index.ts"
+        },
+        "clientRpc": {
+          "path": "packages/client/connection/src/client/rpc.ts",
+          "sha256": "4bec17b73920825c11699123970d0d52ed121737d6c88fea9f2003402bb167a7",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/connection/src/client/rpc.ts"
+        },
+        "clientWebApi": {
+          "path": "packages/client/connection/src/client/api.ts",
+          "sha256": "d0debc806f5f10cc4049427c408c46d79cd58f59db9a62ab9432690904c1fd32",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/connection/src/client/api.ts"
+        },
+        "slotsRuntime": {
+          "path": "packages/client/ui-renderer/src/client/registry.ts",
+          "sha256": "c66a5ca95339692de1afa3e3e8edd3e82025833f74db4b48567511ab89568392",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-renderer/src/client/registry.ts"
+        },
+        "settingsContract": {
+          "path": "packages/client/ui-settings/src/client/contract/slots.ts",
+          "sha256": "5db4a2ce059582b70e8bf00481e36b730ac5e61894a81f3ae40dd02b3936a1dc",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-settings/src/client/contract/slots.ts"
+        },
+        "layoutService": {
+          "path": "packages/client/ui-layout/src/client/service.ts",
+          "sha256": "0892c392bd62e412c67e3d85e01fc5c0ca8187c806dfb98c4e59afd3c7ebccca",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-layout/src/client/service.ts"
+        },
+        "gateway": {
+          "path": "packages/api/gateway/src/index.ts",
+          "sha256": "c302052f192424b572d152f0ff1136d55e7cf8fbc9b3c13226efe6c1013a0f34",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/api/gateway/src/index.ts"
+        },
+        "sidebarContract": {
+          "path": "packages/client/ui-sidebar/src/client/contract/slots.ts",
+          "sha256": "28883c913be36906e9821d264771578ccd121fd0204ec3bed28fbcc1ca13da91",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-sidebar/src/client/contract/slots.ts"
+        },
+        "connectionPackage": {
+          "path": "packages/client/connection/package.json",
+          "sha256": "c080b38bdbc14cd04cb311cfe8eec2f1c8503e50659c4d886c40ab136e1efbe1",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/connection/package.json"
+        },
+        "layoutPackage": {
+          "path": "packages/client/ui-layout/package.json",
+          "sha256": "a08d0745eff5e32d3efae61c23bdb5bc7948ea96d3ce6e1b6b30d0f8c5cafd2c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-layout/package.json"
+        },
+        "sidebarPackage": {
+          "path": "packages/client/ui-sidebar/package.json",
+          "sha256": "643b380d91d70f5f34fb30d0f7203bc3dd57a4c03112d7b2e54c20c76d59d679",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-sidebar/package.json"
+        },
+        "settingsGeneralPackage": {
+          "path": "packages/client/ui-settings-general/package.json",
+          "sha256": "d4965346d08f2fc41e8a9a4c4be1128fed04229733002c75aaa28681f5afc333",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/ui-settings-general/package.json"
+        },
+        "clientConnection": {
+          "path": "packages/client/connection/src/client/index.ts",
+          "sha256": "035580123a3628417f08b5babb69394bff5a66798fdb912439ef783ecf66f313",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/741a7ae1a55f760398cf93ae3fd9dbd97cb07e90/packages/client/connection/src/client/index.ts"
+        }
+      },
+      "sdk": {
+        "llm": "0.3.0-alpha.1",
+        "adapter": "0.3.0-alpha.1",
+        "typert": "0.3.0-alpha.1",
+        "piAi": "^1.9.0",
+        "cordis": "4.2.0-alpha.4",
+        "schemastery": "3.20.0-alpha.4",
+        "hostNode": "^24.22.3 || >=26.13.1",
+        "clientPackages": {
+          "connectionPackage": "@deepseek-ai/dsh-client-connection",
+          "layoutPackage": "@deepseek-ai/dsh-client-ui-layout",
+          "sidebarPackage": "@deepseek-ai/dsh-client-ui-sidebar",
+          "settingsGeneralPackage": "@deepseek-ai/dsh-client-ui-settings-general"
+        }
+      },
+      "features": {
+        "registerAdapter": true,
+        "registerConfigurableProviders": true,
+        "registerModelDiscovery": true,
+        "stream": true,
+        "streamWithSnapshot": true,
+        "prepareCall": true,
+        "typertRemote": true,
+        "typertService": true,
+        "rpcFourArguments": true,
+        "rpcResultEnvelope": true,
+        "rpcNamedArgs": true,
+        "rpcOkValue": true,
+        "slotInject": true,
+        "settingsSection": true,
+        "keyedMain": true,
+        "sidebarPanelList": true,
+        "selectPanel": true,
+        "clientConnection": true
+      },
+      "verification": {
+        "sourceAudit": true,
+        "registrationFixture": true,
+        "officialModuleFixture": true,
+        "fullHistoricalHostRuntime": false
+      },
+      "moduleFixture": {
+        "evidenceKind": "host-line packages, not a rebuild of this tag",
+        "hostPackages": "real DSH installation on the cordis 4.2.0-alpha.4 line",
+        "llm": "resolveRetryPolicy + attributionHeaders",
+        "typert": "TypertRemoteService + Remote initializer",
+        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "streamFixture": {
+          "outputBudget": 64000,
+          "requestUntouched": true,
+          "upstreamNetwork": false
+        },
+        "upstreamNetwork": false,
+        "fullHistoricalHostRuntime": false
+      }
+    },
+    {
+      "tag": "dsh-v0.2.3-alpha.4",
+      "version": "0.2.3-alpha.4",
+      "sha": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
+      "sourceEvidence": {
+        "llm": {
+          "path": "packages/llm/llm/src/index.ts",
+          "sha256": "d0392ffa974b6c75fa68c6a37353046665912c6b92291c2dee4e768193d17d71",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/llm/llm/src/index.ts"
+        },
+        "adapter": {
+          "path": "packages/llm/llm-pi-ai/src/adapter.ts",
+          "sha256": "dc5bc48c44c54a4324b39bd5ba339ba8934bcf188bddb1125f0e779f05102215",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/llm/llm-pi-ai/src/adapter.ts"
+        },
+        "typert": {
+          "path": "packages/typert/protocol/src/index.ts",
+          "sha256": "bfedc58927579edea8811313ae6c0174370ad354d8aef8c8591008cc292b3ffa",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/typert/protocol/src/index.ts"
+        },
+        "llmPackage": {
+          "path": "packages/llm/llm/package.json",
+          "sha256": "ec22ae60708b94da16c744cb66125dbbb0e760f2fe9ef2efaf49e87bb4ab2127",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/llm/llm/package.json"
+        },
+        "adapterPackage": {
+          "path": "packages/llm/llm-pi-ai/package.json",
+          "sha256": "78672f8338756d4edcb2dc9fa419de3032dea29aebafad457f92e2781c1f0f58",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/llm/llm-pi-ai/package.json"
+        },
+        "typertPackage": {
+          "path": "packages/typert/protocol/package.json",
+          "sha256": "756cc7d7f71c1302ce625e1576eaed81c4db12ac8885e9c9702d60debe61f028",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/typert/protocol/package.json"
+        },
+        "cordis": {
+          "path": "vendor/cordis/package.json",
+          "sha256": "e5f2f3355206494aef9721122be5ee9a37110f9d233c2f7f672b0c11e4f282a4",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/vendor/cordis/package.json"
+        },
+        "schemastery": {
+          "path": "vendor/schemastery/package.json",
+          "sha256": "7fc9a4db9bad03e26e8134ff71b3864e2a2b16143f0374147bf4ff23225571ba",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/vendor/schemastery/package.json"
+        },
+        "rootPackage": {
+          "path": "package.json",
+          "sha256": "51c7e47d6ec7316e03394d34e546c91281bd6602cabd860cb945ecad7e4b4177",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/package.json"
+        },
+        "connection": {
+          "path": "packages/client/connection/src/index.ts",
+          "sha256": "ff3ae02f2f0e151822d7a1be9a0678f09c6a677df40e6dded84607aa2f74f72f",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/connection/src/index.ts"
+        },
+        "slots": {
+          "path": "packages/client/ui-slots/src/client/index.ts",
+          "sha256": "785610b8d2ade53bde41ab16533b1672b0834577c3ebf5e34c764743a83f4330",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-slots/src/client/index.ts"
+        },
+        "sidebar": {
+          "path": "packages/client/ui-sidebar/src/client/index.ts",
+          "sha256": "61cc334166a838700602daaf9ad8071af543a8a8960c73ba03087f816501de07",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-sidebar/src/client/index.ts"
+        },
+        "settings": {
+          "path": "packages/client/ui-settings/src/client/index.ts",
+          "sha256": "74802916a0c9c070558d9863d987a96cb06205da04a67c7a1449f54d1fc219e6",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-settings/src/client/index.ts"
+        },
+        "layout": {
+          "path": "packages/client/ui-layout/src/client/index.ts",
+          "sha256": "664d499620b9e64ca50cb93cd35a5aedbac542274a512baf4447c2cae7304682",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-layout/src/client/index.ts"
+        },
+        "clientRpc": {
+          "path": "packages/client/connection/src/client/rpc.ts",
+          "sha256": "4bec17b73920825c11699123970d0d52ed121737d6c88fea9f2003402bb167a7",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/connection/src/client/rpc.ts"
+        },
+        "clientWebApi": {
+          "path": "packages/client/connection/src/client/api.ts",
+          "sha256": "d0debc806f5f10cc4049427c408c46d79cd58f59db9a62ab9432690904c1fd32",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/connection/src/client/api.ts"
+        },
+        "slotsRuntime": {
+          "path": "packages/client/ui-renderer/src/client/registry.ts",
+          "sha256": "c66a5ca95339692de1afa3e3e8edd3e82025833f74db4b48567511ab89568392",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-renderer/src/client/registry.ts"
+        },
+        "settingsContract": {
+          "path": "packages/client/ui-settings/src/client/contract/slots.ts",
+          "sha256": "5db4a2ce059582b70e8bf00481e36b730ac5e61894a81f3ae40dd02b3936a1dc",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-settings/src/client/contract/slots.ts"
+        },
+        "layoutService": {
+          "path": "packages/client/ui-layout/src/client/service.ts",
+          "sha256": "0892c392bd62e412c67e3d85e01fc5c0ca8187c806dfb98c4e59afd3c7ebccca",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-layout/src/client/service.ts"
+        },
+        "gateway": {
+          "path": "packages/api/gateway/src/index.ts",
+          "sha256": "c302052f192424b572d152f0ff1136d55e7cf8fbc9b3c13226efe6c1013a0f34",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/api/gateway/src/index.ts"
+        },
+        "sidebarContract": {
+          "path": "packages/client/ui-sidebar/src/client/contract/slots.ts",
+          "sha256": "28883c913be36906e9821d264771578ccd121fd0204ec3bed28fbcc1ca13da91",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-sidebar/src/client/contract/slots.ts"
+        },
+        "connectionPackage": {
+          "path": "packages/client/connection/package.json",
+          "sha256": "0cad5e5e5e3a37a7847ca0f9feaba8a73b1231d8ba4341d45df0fba9b9242267",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/connection/package.json"
+        },
+        "layoutPackage": {
+          "path": "packages/client/ui-layout/package.json",
+          "sha256": "e72f24c55dc04581f5118d7b65b88e73da1232259e5f6588c6415ebf5c9bcd8f",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-layout/package.json"
+        },
+        "sidebarPackage": {
+          "path": "packages/client/ui-sidebar/package.json",
+          "sha256": "077feeca29bcdf8cae3d536d10281168dc9d8ee3be9d692a368e42506f4baf9e",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-sidebar/package.json"
+        },
+        "settingsGeneralPackage": {
+          "path": "packages/client/ui-settings-general/package.json",
+          "sha256": "bd308b0994999dedc031a4963d17058973aaa8423e4f784b56f3c1f0ef4e9814",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/ui-settings-general/package.json"
+        },
+        "clientConnection": {
+          "path": "packages/client/connection/src/client/index.ts",
+          "sha256": "035580123a3628417f08b5babb69394bff5a66798fdb912439ef783ecf66f313",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/da0d9842537f4ce472691d53ad9467eaa5a0b0a8/packages/client/connection/src/client/index.ts"
+        }
+      },
+      "sdk": {
+        "llm": "0.2.3-alpha.4",
+        "adapter": "0.2.3-alpha.4",
+        "typert": "0.2.3-alpha.4",
+        "piAi": "^1.8.0",
+        "cordis": "4.2.0-alpha.3",
+        "schemastery": "3.20.0-alpha.3",
+        "hostNode": "^24.22.3 || >=26.13.1",
+        "clientPackages": {
+          "connectionPackage": "@deepseek-ai/dsh-client-connection",
+          "layoutPackage": "@deepseek-ai/dsh-client-ui-layout",
+          "sidebarPackage": "@deepseek-ai/dsh-client-ui-sidebar",
+          "settingsGeneralPackage": "@deepseek-ai/dsh-client-ui-settings-general"
+        }
+      },
+      "features": {
+        "registerAdapter": true,
+        "registerConfigurableProviders": true,
+        "registerModelDiscovery": true,
+        "stream": true,
+        "streamWithSnapshot": true,
+        "prepareCall": true,
+        "typertRemote": true,
+        "typertService": true,
+        "rpcFourArguments": true,
+        "rpcResultEnvelope": true,
+        "rpcNamedArgs": true,
+        "rpcOkValue": true,
+        "slotInject": true,
+        "settingsSection": true,
+        "keyedMain": true,
+        "sidebarPanelList": true,
+        "selectPanel": true,
+        "clientConnection": true
+      },
+      "verification": {
+        "sourceAudit": true,
+        "registrationFixture": true,
+        "officialModuleFixture": true,
+        "fullHistoricalHostRuntime": false
+      },
+      "moduleFixture": {
+        "evidenceKind": "host-line packages, not a rebuild of this tag",
+        "hostPackages": "real DSH installation on the cordis 4.2.0-alpha.3 line",
+        "llm": "resolveRetryPolicy + attributionHeaders",
+        "typert": "TypertRemoteService + Remote initializer",
+        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "streamFixture": {
+          "outputBudget": 64000,
+          "requestUntouched": true,
+          "upstreamNetwork": false
+        },
+        "upstreamNetwork": false,
+        "fullHistoricalHostRuntime": false
+      }
+    },
+    {
+      "tag": "dsh-v0.2.3-alpha.3",
+      "version": "0.2.3-alpha.3",
+      "sha": "841f76d3c51966375ebed9b25512ebce4ac02079",
+      "sourceEvidence": {
+        "llm": {
+          "path": "packages/llm/llm/src/index.ts",
+          "sha256": "3ccfd6acd069aafbcbee4eb61453d0b91893ee703c847742bd1cfbbdeac41fb5",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/llm/llm/src/index.ts"
+        },
+        "adapter": {
+          "path": "packages/llm/llm-pi-ai/src/adapter.ts",
+          "sha256": "24a792407225912d4a6abfb175c347f0b511c4b5221d10905429e9baf882f2a4",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/llm/llm-pi-ai/src/adapter.ts"
+        },
+        "typert": {
+          "path": "packages/typert/protocol/src/index.ts",
+          "sha256": "bfedc58927579edea8811313ae6c0174370ad354d8aef8c8591008cc292b3ffa",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/typert/protocol/src/index.ts"
+        },
+        "llmPackage": {
+          "path": "packages/llm/llm/package.json",
+          "sha256": "236bc38dd22df6947f8116260de419dfd9d31fc48acee8bb7a425ef19839c34b",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/llm/llm/package.json"
+        },
+        "adapterPackage": {
+          "path": "packages/llm/llm-pi-ai/package.json",
+          "sha256": "f85eee660c18763cb9f4f5a68be6b4e5fbd074acf0a89ee4260e96d78b8af428",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/llm/llm-pi-ai/package.json"
+        },
+        "typertPackage": {
+          "path": "packages/typert/protocol/package.json",
+          "sha256": "bc701a4c080ca4f73ccafee5cfa8bc89aceaf65ce3b25fc63dc151a7cbcf9d86",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/typert/protocol/package.json"
+        },
+        "cordis": {
+          "path": "vendor/cordis/package.json",
+          "sha256": "754c44802cd03ca3ca7a4f9029a7e4d6122b4aeea24f6beedadd3b13ccea34ea",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/vendor/cordis/package.json"
+        },
+        "schemastery": {
+          "path": "vendor/schemastery/package.json",
+          "sha256": "50e8112d979b2e2221fe104d2b0f8e842bb8051c486d9b1f1bc353adca547b07",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/vendor/schemastery/package.json"
+        },
+        "rootPackage": {
+          "path": "package.json",
+          "sha256": "e6c8b4752c493e220c104d08468385e344ee424e2a66b6770145875fcb9cde0c",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/package.json"
+        },
+        "connection": {
+          "path": "packages/client/connection/src/index.ts",
+          "sha256": "ff3ae02f2f0e151822d7a1be9a0678f09c6a677df40e6dded84607aa2f74f72f",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/connection/src/index.ts"
+        },
+        "slots": {
+          "path": "packages/client/ui-slots/src/client/index.ts",
+          "sha256": "785610b8d2ade53bde41ab16533b1672b0834577c3ebf5e34c764743a83f4330",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-slots/src/client/index.ts"
+        },
+        "sidebar": {
+          "path": "packages/client/ui-sidebar/src/client/index.ts",
+          "sha256": "61cc334166a838700602daaf9ad8071af543a8a8960c73ba03087f816501de07",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-sidebar/src/client/index.ts"
+        },
+        "settings": {
+          "path": "packages/client/ui-settings/src/client/index.ts",
+          "sha256": "74802916a0c9c070558d9863d987a96cb06205da04a67c7a1449f54d1fc219e6",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-settings/src/client/index.ts"
+        },
+        "layout": {
+          "path": "packages/client/ui-layout/src/client/index.ts",
+          "sha256": "c9213eefe094903235aadffdc552d1c73d0fff31a49cf77d16c963e35be0c5c3",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-layout/src/client/index.ts"
+        },
+        "clientRpc": {
+          "path": "packages/client/connection/src/client/rpc.ts",
+          "sha256": "4bec17b73920825c11699123970d0d52ed121737d6c88fea9f2003402bb167a7",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/connection/src/client/rpc.ts"
+        },
+        "clientWebApi": {
+          "path": "packages/client/connection/src/client/api.ts",
+          "sha256": "d0debc806f5f10cc4049427c408c46d79cd58f59db9a62ab9432690904c1fd32",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/connection/src/client/api.ts"
+        },
+        "slotsRuntime": {
+          "path": "packages/client/ui-renderer/src/client/registry.ts",
+          "sha256": "c66a5ca95339692de1afa3e3e8edd3e82025833f74db4b48567511ab89568392",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-renderer/src/client/registry.ts"
+        },
+        "settingsContract": {
+          "path": "packages/client/ui-settings/src/client/contract/slots.ts",
+          "sha256": "5db4a2ce059582b70e8bf00481e36b730ac5e61894a81f3ae40dd02b3936a1dc",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-settings/src/client/contract/slots.ts"
+        },
+        "layoutService": {
+          "path": "packages/client/ui-layout/src/client/service.ts",
+          "sha256": "0892c392bd62e412c67e3d85e01fc5c0ca8187c806dfb98c4e59afd3c7ebccca",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-layout/src/client/service.ts"
+        },
+        "gateway": {
+          "path": "packages/api/gateway/src/index.ts",
+          "sha256": "c302052f192424b572d152f0ff1136d55e7cf8fbc9b3c13226efe6c1013a0f34",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/api/gateway/src/index.ts"
+        },
+        "sidebarContract": {
+          "path": "packages/client/ui-sidebar/src/client/contract/slots.ts",
+          "sha256": "28883c913be36906e9821d264771578ccd121fd0204ec3bed28fbcc1ca13da91",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-sidebar/src/client/contract/slots.ts"
+        },
+        "connectionPackage": {
+          "path": "packages/client/connection/package.json",
+          "sha256": "9081dd1c1fe34f7da6f1574b9a4ff83b2a7ed023a7fe9573cd128a8c3c127049",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/connection/package.json"
+        },
+        "layoutPackage": {
+          "path": "packages/client/ui-layout/package.json",
+          "sha256": "01035ae65ea3867a49f51182e53d398f6d308cabca5aacae4fd80537343f57c2",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-layout/package.json"
+        },
+        "sidebarPackage": {
+          "path": "packages/client/ui-sidebar/package.json",
+          "sha256": "ca4a5820b427e2893945359c2ff3d47c3f016a70e1a7bf789cc33f01ab70416d",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-sidebar/package.json"
+        },
+        "settingsGeneralPackage": {
+          "path": "packages/client/ui-settings-general/package.json",
+          "sha256": "98b770e8a21c425b9e28b1d1e545c14854b4d18209b63196c736ee2762548f72",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/ui-settings-general/package.json"
+        },
+        "clientConnection": {
+          "path": "packages/client/connection/src/client/index.ts",
+          "sha256": "564bbe3c514171f10555b1d2740b201eacc3d5b3d81509fd1551752ebdd6bd21",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/blob/841f76d3c51966375ebed9b25512ebce4ac02079/packages/client/connection/src/client/index.ts"
+        }
+      },
+      "sdk": {
+        "llm": "0.2.3-alpha.3",
+        "adapter": "0.2.3-alpha.3",
+        "typert": "0.2.3-alpha.3",
+        "piAi": "^1.3.0",
+        "cordis": "4.2.0-alpha.2",
+        "schemastery": "3.20.0-alpha.2",
+        "hostNode": "^24.22.3 || >=26.13.1",
+        "clientPackages": {
+          "connectionPackage": "@deepseek-ai/dsh-client-connection",
+          "layoutPackage": "@deepseek-ai/dsh-client-ui-layout",
+          "sidebarPackage": "@deepseek-ai/dsh-client-ui-sidebar",
+          "settingsGeneralPackage": "@deepseek-ai/dsh-client-ui-settings-general"
+        }
+      },
+      "features": {
+        "registerAdapter": true,
+        "registerConfigurableProviders": true,
+        "registerModelDiscovery": true,
+        "stream": true,
+        "streamWithSnapshot": true,
+        "prepareCall": true,
+        "typertRemote": true,
+        "typertService": true,
+        "rpcFourArguments": true,
+        "rpcResultEnvelope": true,
+        "rpcNamedArgs": true,
+        "rpcOkValue": true,
+        "slotInject": true,
+        "settingsSection": true,
+        "keyedMain": true,
+        "sidebarPanelList": true,
+        "selectPanel": true,
+        "clientConnection": true
+      },
+      "verification": {
+        "sourceAudit": true,
+        "registrationFixture": true,
+        "officialModuleFixture": true,
+        "fullHistoricalHostRuntime": false
+      },
+      "moduleFixture": {
+        "evidenceKind": "host-line packages, not a rebuild of this tag",
+        "hostPackages": "real DSH installation on the cordis 4.2.0-alpha.2 line",
+        "llm": "resolveRetryPolicy + attributionHeaders",
+        "typert": "TypertRemoteService + Remote initializer",
+        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "streamFixture": {
+          "outputBudget": 64000,
+          "requestUntouched": true,
+          "upstreamNetwork": false
+        },
+        "upstreamNetwork": false,
+        "fullHistoricalHostRuntime": false
+      }
+    },
     {
       "tag": "dsh-v0.2.3-alpha.2",
       "version": "0.2.3-alpha.2",
