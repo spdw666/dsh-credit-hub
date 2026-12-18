@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.3.9
+
+Evidence only. 0.3.8 already declared and CI-tested 0.3.0-rc.2, rc.3 and rc.4,
+but their matrix rows recorded **host-line package evidence** — the probe ran
+against the installed 0.3.0-rc.4 packages, not against each tag's own sources.
+This release closes that gap: rc.2, rc.3 and rc.4 are now each compiled from
+their own official sources and run through the full module contract.
+
+- For each of the three tags, `packages/typert/protocol/src/index.ts`,
+  `packages/llm/llm/src/index.ts` and `packages/llm/llm-pi-ai/src/adapter.ts` are
+  compiled together with the cordis that tag declares (4.2.0 for rc.2, 4.2.1 for
+  rc.3/rc.4), then the same five-seam contract runs: TypertRemoteService +
+  Remote initializer, resolveRetryPolicy / attributionHeaders, PiAiAdapter
+  listModels / resolveModel / providerRetryPolicy / stream.
+- Result for all three: context 1000000, retry 1, tools present, output budget
+  64000, request untouched. The matrix rows now say `per-tag compiled official
+  sources` and carry the tag's own sha.
+- No plugin runtime change; no declaration change. 0.3.8's code, deps and CI are
+  identical.
+
 ## 0.3.8
 
 Follow the host to DSH 0.3.0-rc.4, covering rc.2, rc.3 and rc.4 in one window.

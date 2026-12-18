@@ -198,12 +198,19 @@
         "fullHistoricalHostRuntime": false
       },
       "moduleFixture": {
-        "evidenceKind": "host-line packages, not a rebuild of this tag",
-        "hostPackages": "real DSH installation on the cordis 4.2.1 line",
-        "llm": "resolveRetryPolicy + attributionHeaders",
-        "typert": "TypertRemoteService + Remote initializer",
-        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "evidenceKind": "per-tag compiled official sources",
+        "tagSha": "22a53e17f6b4c38096bfa655da76c46f2f9887b3",
+        "llm": "same official tag source",
+        "typert": "same official tag source",
+        "piAi": "same official tag source; dependency @earendil-works/pi-ai ^1.9.0",
+        "cordisDependency": "installed 4.2.1 (own dir)",
+        "typertDescriptor": true,
+        "listModels": true,
+        "resolveModel": true,
+        "providerRetryPolicy": true,
         "streamFixture": {
+          "completeContext": true,
+          "toolDefinition": true,
           "outputBudget": 64000,
           "requestUntouched": true,
           "upstreamNetwork": false
@@ -390,12 +397,19 @@
         "fullHistoricalHostRuntime": false
       },
       "moduleFixture": {
-        "evidenceKind": "host-line packages, not a rebuild of this tag",
-        "hostPackages": "real DSH installation on the cordis 4.2.1 line",
-        "llm": "resolveRetryPolicy + attributionHeaders",
-        "typert": "TypertRemoteService + Remote initializer",
-        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "evidenceKind": "per-tag compiled official sources",
+        "tagSha": "181d6850adc0aee018af2e4d66def7f42f23e3be",
+        "llm": "same official tag source",
+        "typert": "same official tag source",
+        "piAi": "same official tag source; dependency @earendil-works/pi-ai ^1.9.0",
+        "cordisDependency": "installed 4.2.1 (own dir)",
+        "typertDescriptor": true,
+        "listModels": true,
+        "resolveModel": true,
+        "providerRetryPolicy": true,
         "streamFixture": {
+          "completeContext": true,
+          "toolDefinition": true,
           "outputBudget": 64000,
           "requestUntouched": true,
           "upstreamNetwork": false
@@ -582,12 +596,19 @@
         "fullHistoricalHostRuntime": false
       },
       "moduleFixture": {
-        "evidenceKind": "host-line packages, not a rebuild of this tag",
-        "hostPackages": "real DSH installation on the cordis 4.2.0 line",
-        "llm": "resolveRetryPolicy + attributionHeaders",
-        "typert": "TypertRemoteService + Remote initializer",
-        "piAi": "listModels/resolveModel/providerRetryPolicy/stream",
+        "evidenceKind": "per-tag compiled official sources",
+        "tagSha": "3c8592f5417a5cb74e52832ac656260f3a3b58ee",
+        "llm": "same official tag source",
+        "typert": "same official tag source",
+        "piAi": "same official tag source; dependency @earendil-works/pi-ai ^1.9.0",
+        "cordisDependency": "installed 4.2.0 (own dir)",
+        "typertDescriptor": true,
+        "listModels": true,
+        "resolveModel": true,
+        "providerRetryPolicy": true,
         "streamFixture": {
+          "completeContext": true,
+          "toolDefinition": true,
           "outputBudget": 64000,
           "requestUntouched": true,
           "upstreamNetwork": false
