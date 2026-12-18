@@ -57,7 +57,7 @@ test('current test runtime passes the actual version and in-memory SQLite probe'
 });
 test('installed DSH official standalone Node passes the actual capability probe when present',async t=>{
   if(process.platform!=='win32'){t.skip('The local installed DSH runtime probe is Windows-specific');return}
-  const file=win32.join(process.env.LOCALAPPDATA??'C:\\SAMPLE','Programs','DeepSeek Harness','resources','app','runtime','primary-runtime','dependencies','node','bin','node.exe');
+  const file=win32.join(process.env.LOCALAPPDATA??'C:\\SAMPLE','Programs','DeepSeek Harness','resources','runtime','primary-runtime','dependencies','node','bin','node.exe');
   try{await access(file)}catch{t.skip('No existing DSH desktop install at the official local path');return}
   const result=await probeWorkerNode(file);assert.equal(isSupportedWorkerProbe(result),true);assert.equal(result.electron,false);
 });

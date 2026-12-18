@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.3.8
+
+Follow the host to DSH 0.3.0-rc.4, covering rc.2, rc.3 and rc.4 in one window.
+
+- **No plugin runtime change.** Across the three releases llm stays at 66
+  exports and typert at 16; the only official sources that moved are the
+  package manifests, `ui-settings`, and the cordis/schemastery vendor pins
+  (4.2.0 → 4.2.1, 3.20.0 → 3.20.1). Every seam this plugin binds is unchanged.
+- Host surface probed against the installed 0.3.0-rc.4 packages: 66 / 16 / 6
+  exports, the same 18 seams, the same sidebar slot contract; `resolveRetryPolicy`,
+  `attributionHeaders`, `TypertRemoteService`, `Remote` and `PiAiAdapter` all
+  behave as expected at the 64000-token budget with the request untouched.
+- Audited tag matrix 45 → 48 (last tag `dsh-v0.3.0-rc.4`, sha `22a53e17…`);
+  the development SDK now carries per-version rows through rc.4 and defaults to
+  it; CI grows to 16 jobs (three more Node 24.22.3 hosts).
+- No code fix was needed this time: the retry-after precedence fix from 0.3.6
+  and the HTTP boundary test from 0.3.7 still pass on the new host line.
+
 ## 0.3.7
 
 Answer the security disclosure the market maintainer appended to our entry on

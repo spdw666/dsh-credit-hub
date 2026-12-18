@@ -42,6 +42,12 @@ jobs:
             node: '24.22.3'
           - dsh-sdk: 0.3.0-rc.1
             node: '24.22.3'
+          - dsh-sdk: 0.3.0-rc.2
+            node: '24.22.3'
+          - dsh-sdk: 0.3.0-rc.3
+            node: '24.22.3'
+          - dsh-sdk: 0.3.0-rc.4
+            node: '24.22.3'
     env:
       CREDIT_HUB_TEST_DSH_VERSION: ${{ matrix.dsh-sdk }}
     steps:
