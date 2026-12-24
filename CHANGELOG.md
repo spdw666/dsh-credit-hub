@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.3.10
+
+Follow the host to DSH 0.3.0-rc.5.
+
+- **No plugin runtime change, and this time no declaration gap either.** rc.5
+  differs from rc.4 in 8 of the 51 audited official paths, and all 8 are
+  `package.json` files whose only changed field is `version`. llm, typert, the
+  pi-ai adapter and every client slot contract are byte-identical, so the
+  adapters, the worker and the client are untouched.
+- rc.5 is audited per tag like rc.2/rc.3/rc.4 already were: its own
+  `packages/typert/protocol/src/index.ts`, `packages/llm/llm/src/index.ts` and
+  `packages/llm/llm-pi-ai/src/adapter.ts` are compiled together with the cordis
+  the line declares (4.2.1) and run through the five-seam contract − Typert
+  remote service, retry policy, attribution headers, model listing and a full
+  64000-token stream with the request untouched. PASS.
+- Audited tag matrix 48 → 49 (last tag `dsh-v0.3.0-rc.5`, sha `42235f12…`).
+  `LAST_AUDITED_DSH_VERSION` and the README banner move with it, the development
+  SDK defaults to rc.5, and CI gains one more Node 24.22.3 job.
+- The peer ranges already admitted 0.3.0-rc.5 since 0.3.8, but the vendor pins
+  still stopped at cordis 4.2.0 / schemastery 3.19.0 while the 0.3.0 line ships
+  4.2.1 / 3.20.1. Both are optional peers, so this never blocked an install, but
+  the declared range now covers what the host actually provides.
+- Known limit, unchanged: the matrix is source and module-contract evidence for
+  49 tags, not 49 installed desktop runtimes. The last full desktop acceptance
+  remains DSH 0.2.1-rc.2.
+
 ## 0.3.9
 
 Evidence only. 0.3.8 already declared and CI-tested 0.3.0-rc.2, rc.3 and rc.4,
