@@ -64,9 +64,11 @@ export function gatewayRetryRecovery(payload,next){
 }
 
 export function registerGatewayRetryRecovery(ctx){
-  // Cordis true == prepend: terminate the waterfall before llm-retry schedules
-  // an additional whole gateway pool. effect owns listener disposal/HMR cleanup.
-  return ctx.effect(()=>ctx.on('agent/request-error',gatewayRetryRecovery,true));
+  // Prepend via the EventOptions object: terminate the waterfall before llm-retry
+  // schedules an additional whole gateway pool. cordis 4.2.2-alpha/4.3 dropped the
+  // boolean shorthand for the third argument; an object is accepted by every
+  // cordis line this plugin supports. effect owns listener disposal/HMR cleanup.
+  return ctx.effect(()=>ctx.on('agent/request-error',gatewayRetryRecovery,{prepend:true}));
 }
 
 export function wrapGatewayRetryMetadata(adapter,{models,ownedGateway=false}){

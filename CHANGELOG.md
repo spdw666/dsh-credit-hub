@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.11
+
+Follow the host to DSH 0.4.0-rc.2, covering five tags in one window: alpha.1, alpha.2, alpha.3, rc.1 and rc.2.
+
+- **Cordis 4.3 regression fixed.** cordis 4.2.2-alpha and 4.3.0 dropped the boolean shorthand for the third argument of `ctx.on(name, listener, options)`: passing `true` no longer prepends, so the gateway retry guard was registered after the normal listeners and no longer owned its failures on the new line (`gateway-retry-metadata.test.mjs` "prepend blocks downstream" failed). `plugin/retry-metadata.mjs` and its `engine/bundle` copy now pass `{prepend: true}`, accepted by every cordis line this plugin supports.
+- Apart from that fix, no adapter or worker change. Each of the five tags' own official `typert/protocol`, `llm` and `llm-pi-ai` sources was compiled with the cordis that tag declares (4.2.2-alpha.3 for alpha.1, 4.2.2-alpha.4 for alpha.2/alpha.3, 4.3.0 for rc.1/rc.2) and ran the same five-seam contract: TypertRemoteService + Remote initializer, resolveRetryPolicy + attributionHeaders, PiAiAdapter listModels / resolveModel / providerRetryPolicy / stream at context 1000000, retry 1, 64000-token budget with the request untouched. All five PASS.
+- The occupied client slots (`main` keyed, `sidebar.panellist` list, `settings.section` list) keep their kind and scope; the PiAiAdapterOptions shape (8 fields) is unchanged; `resolveRetryPolicy`, `attributionHeaders`, `TypertRemoteService`, `Remote` and `PiAiAdapter` all remain exported.
+- Audited tag matrix 49 → 54 (alpha.1..rc.2, last tag `dsh-v0.4.0-rc.2`, sha `29eacede0b…`). The rc line moves to cordis 4.3.0 / schemastery 3.21.0 / loader 1.3.0 / pi-ai ^1.11.0; alpha.1 to 4.2.2-alpha.3 / 3.20.2-alpha.3 / 1.2.2-alpha.3; alpha.2/3 to 4.2.2-alpha.4 / 3.20.2-alpha.4 / 1.2.2-alpha.4. Peer ranges admit every audited version, the development SDK defaults to 0.4.0-rc.2, CI gains five Node 24.22.3 jobs (17 → 22).
+- Host `engines.node` stays `^24.22.3 || >=26.13.1`; the worker minimum stays 22.23.3 (the worker is an independent process).
+- Known limit, unchanged: the matrix is source and module-contract evidence for 54 tags, not 54 installed desktop runtimes. The last full desktop acceptance remains DSH 0.2.1-rc.2.
+
 ## 0.3.10
 
 Follow the host to DSH 0.3.0-rc.5.

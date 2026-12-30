@@ -1,5 +1,25 @@
 [
   {
+    "name": "dsh-v0.4.0-rc.2",
+    "sha": "29eacede0b60be1d4943f53ab40854d55a207ffd"
+  },
+  {
+    "name": "dsh-v0.4.0-rc.1",
+    "sha": "a27af8b2726eccfcbdbffc1c79b5100248bb81bc"
+  },
+  {
+    "name": "dsh-v0.4.0-alpha.3",
+    "sha": "aea4633933c8dbe57e6f1dec92d368e28f117ce4"
+  },
+  {
+    "name": "dsh-v0.4.0-alpha.2",
+    "sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
+  },
+  {
+    "name": "dsh-v0.4.0-alpha.1",
+    "sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+  },
+  {
     "name": "dsh-v0.3.0-rc.5",
     "sha": "42235f1263a2e7bd2e07617d27f498dcbb77a261"
   },
